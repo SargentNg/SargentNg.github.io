@@ -44,5 +44,4 @@
 * 🧾 **Personal Accountant:** Self-hosted household-finance ledger with a live dashboard — statements extracted into a SQLite source-of-truth with row-level provenance, tracking accounts, rental properties, and debt-payoff milestones through deterministic, auditable rebuilds. Privacy-first by design: no third-party credential feeds.
 * 💹 **[Market Arbitrageur](https://github.com/SargentNg/Market-Arbitrageur):** Pricing-efficiency tooling for secondary markets — valuation models and liquidity screens that surface mispriced assets and collectibles.
 * 🔍 **The Retriever:** Local, private hybrid semantic search (keyword + vector + OpenCLIP visual channel) across an entire OneDrive library — in-process embeddings, exact KNN, SQLite/FTS5, strictly read-only by design.
-* 📈 **Market Asset Valuation:** Analyzing secondary-market asset efficiencies, valuation models, and collectibles liquidity.
 * 🐕 **Life:** Dedicated hands-on builder and renovator
